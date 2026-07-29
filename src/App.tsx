@@ -53,13 +53,16 @@ export default function App() {
           </div>
           <div className="f">
             <span className="f-label">安全箱</span>
-            <select className="sel" value={safebox} onChange={e => setSafebox(e.target.value)}>
-              <option value="">无</option>
-              <option value="基础1×2">基础 1×2</option>
-              <option value="进阶2×2">进阶 2×2</option>
-              <option value="高级2×3">高级 2×3</option>
-              <option value="顶级3×3">顶级 3×3</option>
-            </select>
+            <div className="sel-wrap">
+              <select className="sel" value={safebox} onChange={e => setSafebox(e.target.value)}>
+                <option value="">无</option>
+                <option value="基础1×2">基础 1×2</option>
+                <option value="进阶2×2">进阶 2×2</option>
+                <option value="高级2×3">高级 2×3</option>
+                <option value="顶级3×3">顶级 3×3</option>
+              </select>
+              <div className="sel-arrow" />
+            </div>
           </div>
         </div>
       </div>
@@ -69,17 +72,23 @@ export default function App() {
         <div className="row-2">
           <div className="f">
             <span className="f-label">体力等级</span>
-            <select className="sel" value={stamina} onChange={e => setStamina(e.target.value)}>
-              <option value="">无</option>
-              {[1,2,3,4,5,6,7].map(n => <option key={n} value={n}>Lv.{n}</option>)}
-            </select>
+            <div className="sel-wrap">
+              <select className="sel" value={stamina} onChange={e => setStamina(e.target.value)}>
+                <option value="">无</option>
+                {[1,2,3,4,5,6,7].map(n => <option key={n} value={n}>Lv.{n}</option>)}
+              </select>
+              <div className="sel-arrow" />
+            </div>
           </div>
           <div className="f">
             <span className="f-label">负重等级</span>
-            <select className="sel" value={weight} onChange={e => setWeight(e.target.value)}>
-              <option value="">无</option>
-              {[1,2,3,4,5,6,7].map(n => <option key={n} value={n}>Lv.{n}</option>)}
-            </select>
+            <div className="sel-wrap">
+              <select className="sel" value={weight} onChange={e => setWeight(e.target.value)}>
+                <option value="">无</option>
+                {[1,2,3,4,5,6,7].map(n => <option key={n} value={n}>Lv.{n}</option>)}
+              </select>
+              <div className="sel-arrow" />
+            </div>
           </div>
         </div>
       </div>

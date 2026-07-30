@@ -38,8 +38,8 @@ export default function App() {
 
   return (
     <div className="app">
-      <div className="big-title">主页私信上架</div>
-      <div className="header">专业估价 · 安全可靠</div>
+      <div className="big-title">主页私信咨询</div>
+      <div className="header">企业认证</div>
 
       {/* 哈夫币 | 安全箱 */}
       <div className="card">
@@ -141,7 +141,7 @@ export default function App() {
           <div className="modal-box" onClick={e => e.stopPropagation()}>
             <div className="res-label">账号估值</div>
             {result.has ? (
-              <div className="res-price">¥ {result.total.toFixed(2)}</div>
+              <div className="res-price">{result.total.toFixed(2)}</div>
             ) : (
               <p style={{color:'var(--muted)',fontSize:'.82rem',padding:'8px 0'}}>请在上方填写账号信息</p>
             )}

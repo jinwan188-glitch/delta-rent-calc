@@ -39,7 +39,7 @@ export default function App() {
   return (
     <div className="app">
       <div className="big-title">主页私信咨询</div>
-      <div className="header">企业认证</div>
+      <div className="header">专业估价 · 安全可靠</div>
 
       {/* 哈夫币 | 安全箱 */}
       <div className="card">
@@ -150,7 +150,7 @@ export default function App() {
         </div>
       )}
 
-      <footer className="footer">认证商行 · 企业认证 · 谨防私下交易</footer>
+      <footer className="footer">企业认证</footer>
     </div>
   );
 }
